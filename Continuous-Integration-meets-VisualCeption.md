@@ -1,3 +1,4 @@
+## A simple Configuration that should work
 ```yml
 class_name: WebGuy
 modules:

@@ -1,9 +1,20 @@
 ```yml
+class_name: WebGuy
+modules:
+    enabled:
+        - WebDriver
+        - WebHelper
+        - VisualCeption
+        - VisualCeptionReporter
+    config:
+        VisualCeption:
+            maximumDeviation: 0
+            storageStrategy: RemoteStorage
+            expectedImageServer: http://yourimageserver.com/image.php
+            userId: bwhBR4WBEFJHBW 
         VisualCeptionReporter:
             reporter:
               class: CIReporter
-              templateFile: /app1/ela/var/www/app/vc.digital/current/module/Report/templates/ci.php
-              logFile: tests/_log/vcci.html
-              #class: FileReporter
-              #currentImageDir: /tmp/currentImages
+              templateFile: /path/to/templateFile.php
+              logFile: /path/to/logFile.html
 ```

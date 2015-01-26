@@ -4,7 +4,7 @@
 
 
 
-### A simple Configuration that should work
+### simple Configuration
 
 ```yml
 class_name: WebGuy

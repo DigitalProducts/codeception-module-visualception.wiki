@@ -1,4 +1,4 @@
-'''yml
+```yml
         VisualCeptionReporter:
             reporter:
               class: CIReporter
@@ -6,4 +6,4 @@
               logFile: tests/_log/vcci.html
               #class: FileReporter
               #currentImageDir: /tmp/currentImages
-'''
+```

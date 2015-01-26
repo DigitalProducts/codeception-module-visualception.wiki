@@ -1,3 +1,9 @@
+# Continuous Integration Server
+
+## Bamboo
+
+
+
 ### A simple Configuration that should work
 
 ```yml
